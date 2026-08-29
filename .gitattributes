@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Binary files
+*.bin binary
+*.img binary
+*.mbn binary
+*.apk binary
+*.zip binary
+*.tar.bz2 binary
+*.tar.xz binary
